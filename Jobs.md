@@ -46,6 +46,16 @@ Finally click on the 'Save' button to create the job.
 ##Monitoring a Job
 Once a job is configured, you can start it to begin monitoring data in the source dataset and pushing it to Power BI every so many seconds. You start a job by clicking the 'Start Job' link against the job name in the job list. Once a job starts running, its background is changed to light green color. 
 
-##Modifying a Job
-Double clicking a non-running job form the list will open up the Job Settings form.
+For a running job one can see the last polled date ad the number of records that have been pushed to Power BI since this job was started.
 
+![Running Job](https://github.com/prakashmehrotra/livedataset/blob/master/images/job_monitor.png)
+
+For some reason if your job fails, its background will change to yellow. You can see more information about the job by right clicking the job and selecting 'Show Error Details'
+
+![Failed Job](https://github.com/prakashmehrotra/livedataset/blob/master/images/job_monitor_failed.png)
+~~ Image ~~
+
+##Modifying a Job
+Double clicking a non-running job form the list will open up the Job Settings form. One can also modify a non-running job by selecting _Job > Modify_ from the application menu. The only setting that can be changed is the 'Poll Interval'.
+
+In case you need to make more changes, you should 'Clone' (_Job > Clone_) the job and make required changes. You can delete the original job after cloning if you no longer need it.
