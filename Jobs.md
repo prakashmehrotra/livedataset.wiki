@@ -53,7 +53,6 @@ For a running job one can see the last polled date ad the number of records that
 For some reason if your job fails, its background will change to yellow. You can see more information about the job by right clicking the job and selecting 'Show Error Details'
 
 ![Failed Job](https://github.com/prakashmehrotra/livedataset/blob/master/images/job_monitor_failed.png)
-~~ Image ~~
 
 ##Modifying a Job
 Double clicking a non-running job form the list will open up the Job Settings form. One can also modify a non-running job by selecting _Job > Modify_ from the application menu. The only setting that can be changed is the 'Poll Interval'.
