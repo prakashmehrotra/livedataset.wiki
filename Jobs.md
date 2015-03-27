@@ -26,7 +26,7 @@ After providing the above information, click on the 'Validate Connection' button
 ####Step 3 - Source Datasets
 Once you have validated the source connection, on this tab are listed all tables that exist in the chosen database. There are 2 options here:
   1. Checking the 'Initial Load' box will load ALL DATA from the table at the start of this job for the first time
-  2. Select tables - You can select one or multiple tables here. for each table you can further select the fields that you would want to sync with Power BI. **Note that at present only those tables can be selected that have [Change Tracking](https://technet.microsoft.com/en-us/library/bb964713(v=sql.110).aspx) enabled**
+  2. Select tables - You can select one or multiple tables here. For each table you can further select the fields that you would want to sync with Power BI. **Note that at present only those tables can be selected that have [Change Tracking](https://technet.microsoft.com/en-us/library/bb964713(v=sql.110).aspx) enabled**
 
 ![Job Settings - Step 3](https://github.com/prakashmehrotra/livedataset/blob/master/images/new_job_step3.png)
 
@@ -46,7 +46,7 @@ Finally click on the 'Save' button to create the job.
 ##Monitoring a Job
 Once a job is configured, you can start it to begin monitoring data in the source dataset and pushing it to Power BI every so many seconds. You start a job by clicking the 'Start Job' link against the job name in the job list. Once a job starts running, its background is changed to light green color. 
 
-For a running job one can see the last polled date ad the number of records that have been pushed to Power BI since this job was started.
+For a running job one can see the last polled date and the number of records that have been pushed to Power BI since this job was started.
 
 ![Running Job](https://github.com/prakashmehrotra/livedataset/blob/master/images/job_monitor.png)
 
