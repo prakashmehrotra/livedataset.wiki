@@ -1,5 +1,5 @@
 #Jobs
-A job is what gets your data from the source to your Power BI Dataset, so to push data into Power BI, one has to first create a job.
+A _job_ is what gets your data from the source to your Power BI Dataset, so to push data into Power BI, one has to first create a job.
 
 ##Creating a Job
 One can create a new job by clicking the menu item Job > Add > SQL Server/SQL Database _(Other connectivity options have not yet been completed and are expected to be part of future releases)_. This would open up the job settings form.
@@ -44,6 +44,7 @@ Now click on 'Validate Connection' to make sure that the connection to Power BI 
 Finally click on the 'Save' button to create the job.
 
 ##Monitoring a Job
+Once a job is configured, you can start it to begin monitoring data in the source dataset and pushing it to Power BI every so many seconds. You start a job by clicking the 'Start Job' link against the job name in the job list. Once a job starts running, its background is changed to light green color. 
 
 ##Modifying a Job
 Double clicking a non-running job form the list will open up the Job Settings form.
