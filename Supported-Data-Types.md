@@ -7,7 +7,7 @@ Power BI API supports limited data types viz.
 * DateTime (DateTime)
 * String (string)
 
-However, SQL or other data sources provides many more types. In order to have better data aggregation, other non-supported data types has to be mapped with the above mentioned types. Below is the mapping table which is currently used for better data aggregation.
+However, SQL or other data sources provides many more types. In order to have better data aggregation in Power BI, other non-supported data types has to be mapped with the above mentioned types. Below is the mapping which is currently used to have better data aggregation.
 
 
 ***
